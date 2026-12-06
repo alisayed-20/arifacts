@@ -37,7 +37,7 @@ jobs:
           path: ~/.npm
           key: deps-node-modules-${{ hashFiles('**/package-lock.json') }}
 
-      - name: Install dependenciesS
+      - name: Install dependenciesSs
         run: npm ci
       - name: Build website
         run: npm run build
